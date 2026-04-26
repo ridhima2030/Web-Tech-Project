@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ResumeForge – Build Your Future</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">⬡</span>
+      <span class="brand-text">ResumeForge</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#templates">Templates</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="theme-icon">☀</span>
+      </button>
+      <button class="btn-ghost" id="openLogin">Sign In</button>
+      <button class="btn-primary" id="openSignup">Get Started Free</button>
+    </div>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#features" class="mm-link">Features</a></li>
+      <li><a href="#templates" class="mm-link">Templates</a></li>
+      <li><a href="#tools" class="mm-link">Tools</a></li>
+      <li><a href="#pricing" class="mm-link">Pricing</a></li>
+      <li><a href="#" class="mm-link" id="mobileLogin">Sign In</a></li>
+      <li><a href="#" class="mm-link highlight" id="mobileSignup">Get Started Free</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== AUTH MODAL ===== -->
+  <div class="modal-overlay" id="authModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal">✕</button>
+      <div class="modal-tabs">
+        <button class="modal-tab active" data-tab="login">Sign In</button>
+        <button class="modal-tab" data-tab="signup">Create Account</button>
+      </div>
+
+      <!-- Login Form -->
+      <div class="auth-form active" id="loginForm">
+        <h2>Welcome back</h2>
+        <p class="auth-sub">Sign in to continue building your career</p>
+        <div class="social-btns">
+          <button class="social-btn"><span>G</span> Continue with Google</button>
+          <button class="social-btn"><span>in</span> Continue with LinkedIn</button>
+        </div>
+        <div class="divider"><span>or</span></div>
+        <label>Email address</label>
+        <input type="email" class="auth-input" placeholder="you@example.com" />
+        <label>Password</label>
+        <input type="password" class="auth-input" placeholder="••••••••" />
+        <a href="#" class="forgot-link">Forgot password?</a>
+        <button class="btn-primary full">Sign In</button>
+      </div>
+
+      <!-- Signup Form -->
+      <div class="auth-form" id="signupForm">
+        <h2>Start for free</h2>
+        <p class="auth-sub">Join 2 million+ professionals</p>
+        <div class="social-btns">
+          <button class="social-btn"><span>G</span> Continue with Google</button>
+          <button class="social-btn"><span>in</span> Continue with LinkedIn</button>
+        </div>
+        <div class="divider"><span>or</span></div>
+        <label>Full name</label>
+        <input type="text" class="auth-input" placeholder="Jane Smith" />
+        <label>Email address</label>
+        <input type="email" class="auth-input" placeholder="you@example.com" />
+        <label>Password</label>
+        <input type="password" class="auth-input" placeholder="Create a strong password" />
+        <button class="btn-primary full">Create Free Account</button>
+        <p class="terms-note">By signing up you agree to our <a href="#">Terms</a> &amp; <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SLIDE 1 – HERO ===== -->
+  <section class="slide slide-hero" id="slide1">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ AI-Powered Resume Builder</div>
+      <h1 class="hero-title">
+        Build Resumes<br />
+        That <em>Land Jobs</em>
+      </h1>
+      <p class="hero-sub">Create an ATS-optimised, recruiter-ready resume in minutes. Over 60 expert templates. Real-time AI feedback. No design skills needed.</p>
+      <div class="hero-cta">
+        <button class="btn-primary large" id="heroSignup">Build My Resume Free</button>
+        <button class="btn-outline large">See Templates</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">2M+</span><span class="stat-label">Resumes Created</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-num">93%</span><span class="stat-label">Interview Rate</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-num">60+</span><span class="stat-label">Expert Templates</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="resume-preview-card">
+        <div class="rp-header">
+          <div class="rp-avatar"></div>
+          <div class="rp-meta">
+            <div class="rp-name-bar"></div>
+            <div class="rp-role-bar"></div>
+          </div>
+        </div>
+        <div class="rp-section-label"></div>
+        <div class="rp-line"></div>
+        <div class="rp-line short"></div>
+        <div class="rp-section-label"></div>
+        <div class="rp-line"></div>
+        <div class="rp-line medium"></div>
+        <div class="rp-line short"></div>
+        <div class="rp-section-label"></div>
+        <div class="rp-skills">
+          <div class="rp-skill-tag"></div>
+          <div class="rp-skill-tag"></div>
+          <div class="rp-skill-tag"></div>
+        </div>
+        <div class="ai-badge-float">✦ AI Score: 97</div>
+      </div>
+      <div class="floating-pill pill1">ATS Friendly ✓</div>
+      <div class="floating-pill pill2">⚡ Instant Download</div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- ===== SLIDE 2 – FEATURES ===== -->
+  <section class="slide slide-features" id="features">
+    <div class="section-label">What We Offer</div>
+    <h2 class="section-title">Everything You Need to <em>Get Hired</em></h2>
+    <div class="features-grid">
+      <div class="feature-card fc-accent">
+        <div class="fc-icon">🤖</div>
+        <h3>AI Content Writer</h3>
+        <p>Our AI generates tailored bullet points, summaries, and keywords based on your job target and experience.</p>
+        <span class="fc-tag">Powered by GPT</span>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon">🎯</div>
+        <h3>ATS Optimizer</h3>
+        <p>Real-time scoring against job descriptions ensures your resume passes Applicant Tracking Systems every time.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon">🎨</div>
+        <h3>One-Click Design</h3>
+        <p>Switch between 60+ designer templates instantly. Customize colors, fonts, and layouts without any design knowledge.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon">📄</div>
+        <h3>Cover Letter Builder</h3>
+        <p>Generate a matching cover letter in seconds that complements your resume and targets the exact role.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon">📊</div>
+        <h3>Resume Analytics</h3>
+        <p>See who views your resume, how long they spend on each section, and get actionable improvement suggestions.</p>
+      </div>
+      <div class="feature-card">
+        <div class="fc-icon">🔗</div>
+        <h3>LinkedIn Import</h3>
+        <p>Import your LinkedIn profile in one click and let our AI instantly structure it into a polished resume.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SLIDE 3 – TEMPLATES ===== -->
+  <section class="slide slide-templates" id="templates">
+    <div class="section-label">Template Gallery</div>
+    <h2 class="section-title">Pick a Style, <em>Make It Yours</em></h2>
+    <div class="template-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="modern">Modern</button>
+      <button class="filter-btn" data-filter="classic">Classic</button>
+      <button class="filter-btn" data-filter="creative">Creative</button>
+      <button class="filter-btn" data-filter="minimal">Minimal</button>
+    </div>
+    <div class="templates-grid">
+      <div class="template-card" data-cat="modern">
+        <div class="tmpl-thumb tmpl-1">
+          <div class="tmpl-sidebar"></div>
+          <div class="tmpl-body">
+            <div class="tmpl-hdr"></div>
+            <div class="tmpl-lines">
+              <div></div><div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+        <div class="tmpl-info">
+          <span class="tmpl-name">Apex</span>
+          <span class="tmpl-cat">Modern</span>
+        </div>
+        <button class="tmpl-use-btn">Use Template</button>
+      </div>
+      <div class="template-card" data-cat="classic">
+        <div class="tmpl-thumb tmpl-2">
+          <div class="tmpl-body full">
+            <div class="tmpl-hdr classic"></div>
+            <div class="tmpl-divider"></div>
+            <div class="tmpl-lines"><div></div><div></div><div></div></div>
+          </div>
+        </div>
+        <div class="tmpl-info">
+          <span class="tmpl-name">Heritage</span>
+          <span class="tmpl-cat">Classic</span>
+        </div>
+        <button class="tmpl-use-btn">Use Template</button>
+      </div>
+      <div class="template-card" data-cat="creative">
+        <div class="tmpl-thumb tmpl-3">
+          <div class="tmpl-creative-accent"></div>
+          <div class="tmpl-body">
+            <div class="tmpl-hdr creative"></div>
+            <div class="tmpl-lines"><div></div><div></div></div>
+          </div>
+        </div>
+        <div class="tmpl-info">
+          <span class="tmpl-name">Canvas</span>
+          <span class="tmpl-cat">Creative</span>
+        </div>
+        <button class="tmpl-use-btn">Use Template</button>
+      </div>
+      <div class="template-card" data-cat="minimal">
+        <div class="tmpl-thumb tmpl-4">
+          <div class="tmpl-body full minimal">
+            <div class="tmpl-hdr minimal"></div>
+            <div class="tmpl-lines"><div></div><div></div><div></div><div></div></div>
+          </div>
+        </div>
+        <div class="tmpl-info">
+          <span class="tmpl-name">Blanc</span>
+          <span class="tmpl-cat">Minimal</span>
+        </div>
+        <button class="tmpl-use-btn">Use Template</button>
+      </div>
+      <div class="template-card" data-cat="modern">
+        <div class="tmpl-thumb tmpl-5">
+          <div class="tmpl-top-bar"></div>
+          <div class="tmpl-body">
+            <div class="tmpl-hdr"></div>
+            <div class="tmpl-lines"><div></div><div></div><div></div></div>
+          </div>
+        </div>
+        <div class="tmpl-info">
+          <span class="tmpl-name">Orbit</span>
+          <span class="tmpl-cat">Modern</span>
+        </div>
+        <button class="tmpl-use-btn">Use Template</button>
+      </div>
+      <div class="template-card" data-cat="classic">
+        <div class="tmpl-thumb tmpl-6">
+          <div class="tmpl-body full">
+            <div class="tmpl-hdr classic-2"></div>
+            <div class="tmpl-lines"><div></div><div></div><div></div></div>
+          </div>
+        </div>
+        <div class="tmpl-info">
+          <span class="tmpl-name">Prestige</span>
+          <span class="tmpl-cat">Classic</span>
+        </div>
+        <button class="tmpl-use-btn">Use Template</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SLIDE 4 – TOOLS ===== -->
+  <section class="slide slide-tools" id="tools">
+    <div class="section-label">Power Tools</div>
+    <h2 class="section-title">Your <em>Career Toolkit</em></h2>
+    <div class="tools-layout">
+      <div class="tools-sidebar">
+        <button class="tool-nav-btn active" data-tool="ats">ATS Score Checker</button>
+        <button class="tool-nav-btn" data-tool="keywords">Keyword Analyzer</button>
+        <button class="tool-nav-btn" data-tool="cover">Cover Letter AI</button>
+        <button class="tool-nav-btn" data-tool="linkedin">LinkedIn Optimizer</button>
+        <button class="tool-nav-btn" data-tool="salary">Salary Estimator</button>
+      </div>
+      <div class="tools-display">
+        <div class="tool-panel active" id="tool-ats">
+          <div class="tool-icon-big">📊</div>
+          <h3>ATS Score Checker</h3>
+          <p>Paste your resume and a job description to instantly see your ATS compatibility score, missing keywords, and a detailed breakdown of how to improve your chances.</p>
+          <div class="tool-demo">
+            <div class="ats-bar-wrap">
+              <span>Keyword Match</span>
+              <div class="ats-bar"><div class="ats-fill" style="--w:78%"></div></div>
+              <span>78%</span>
+            </div>
+            <div class="ats-bar-wrap">
+              <span>Format Score</span>
+              <div class="ats-bar"><div class="ats-fill" style="--w:95%"></div></div>
+              <span>95%</span>
+            </div>
+            <div class="ats-bar-wrap">
+              <span>Skills Relevance</span>
+              <div class="ats-bar"><div class="ats-fill" style="--w:62%"></div></div>
+              <span>62%</span>
+            </div>
+          </div>
+          <button class="btn-primary">Try ATS Checker</button>
+        </div>
+        <div class="tool-panel" id="tool-keywords">
+          <div class="tool-icon-big">🔑</div>
+          <h3>Keyword Analyzer</h3>
+          <p>Automatically extract high-value keywords from any job posting and see which ones are missing from your resume with priority recommendations.</p>
+          <div class="tool-demo keywords-demo">
+            <span class="kw found">Leadership</span>
+            <span class="kw found">Python</span>
+            <span class="kw missing">Agile</span>
+            <span class="kw found">Data Analysis</span>
+            <span class="kw missing">Stakeholder Mgmt</span>
+            <span class="kw found">SQL</span>
+          </div>
+          <button class="btn-primary">Analyze Keywords</button>
+        </div>
+        <div class="tool-panel" id="tool-cover">
+          <div class="tool-icon-big">✉️</div>
+          <h3>Cover Letter AI</h3>
+          <p>Our AI reads your resume and the job description to generate a personalised, compelling cover letter in under 30 seconds.</p>
+          <div class="tool-demo cover-demo">
+            <div class="cover-line long"></div>
+            <div class="cover-line"></div>
+            <div class="cover-line medium"></div>
+            <div class="cover-line long"></div>
+            <div class="cover-line short"></div>
+            <div class="ai-typing-cursor"></div>
+          </div>
+          <button class="btn-primary">Generate Cover Letter</button>
+        </div>
+        <div class="tool-panel" id="tool-linkedin">
+          <div class="tool-icon-big">💼</div>
+          <h3>LinkedIn Optimizer</h3>
+          <p>Get personalized suggestions to improve your LinkedIn headline, summary, and experience sections to attract 3x more recruiter views.</p>
+          <div class="tool-demo">
+            <div class="li-score-ring">
+              <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="none" stroke="var(--border)" stroke-width="8"/><circle cx="40" cy="40" r="34" fill="none" stroke="var(--accent)" stroke-width="8" stroke-dasharray="170 214" stroke-linecap="round" transform="rotate(-90 40 40)"/></svg>
+              <span>79%</span>
+            </div>
+            <p class="li-hint">Profile Strength: Strong</p>
+          </div>
+          <button class="btn-primary">Optimize LinkedIn</button>
+        </div>
+        <div class="tool-panel" id="tool-salary">
+          <div class="tool-icon-big">💰</div>
+          <h3>Salary Estimator</h3>
+          <p>Enter your role, skills, and location to see real salary ranges from millions of data points so you can negotiate with confidence.</p>
+          <div class="tool-demo salary-demo">
+            <div class="salary-range">
+              <span class="sal-low">₹8L</span>
+              <div class="sal-track"><div class="sal-thumb"></div></div>
+              <span class="sal-high">₹24L</span>
+            </div>
+            <div class="sal-avg">Avg: <strong>₹15.4L / year</strong></div>
+          </div>
+          <button class="btn-primary">Check My Salary</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SLIDE 5 – PRICING ===== -->
+  <section class="slide slide-pricing" id="pricing">
+    <div class="section-label">Simple Pricing</div>
+    <h2 class="section-title">Start Free, <em>Upgrade Anytime</em></h2>
+    <div class="billing-toggle">
+      <span>Monthly</span>
+      <label class="toggle-switch">
+        <input type="checkbox" id="billingToggle" />
+        <span class="toggle-knob"></span>
+      </label>
+      <span>Annual <em class="save-badge">Save 40%</em></span>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price"><span class="currency">₹</span><span class="amount" data-monthly="0" data-annual="0">0</span><span class="period">/mo</span></div>
+        <div class="plan-desc">Perfect for getting started</div>
+        <ul class="plan-features">
+          <li>✓ 1 Resume</li>
+          <li>✓ 5 Templates</li>
+          <li>✓ PDF Download</li>
+          <li>✓ ATS Score (basic)</li>
+          <li class="dim">✗ AI Content Writer</li>
+          <li class="dim">✗ Cover Letter Builder</li>
+        </ul>
+        <button class="btn-outline full">Get Started Free</button>
+      </div>
+      <div class="pricing-card featured">
+        <div class="popular-badge">Most Popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price"><span class="currency">₹</span><span class="amount" data-monthly="499" data-annual="299">499</span><span class="period">/mo</span></div>
+        <div class="plan-desc">For serious job seekers</div>
+        <ul class="plan-features">
+          <li>✓ Unlimited Resumes</li>
+          <li>✓ 60+ Templates</li>
+          <li>✓ PDF + DOCX Download</li>
+          <li>✓ AI Content Writer</li>
+          <li>✓ ATS Optimizer</li>
+          <li>✓ Cover Letter Builder</li>
+        </ul>
+        <button class="btn-primary full">Start Pro Trial</button>
+      </div>
+      <div class="pricing-card">
+        <div class="plan-name">Teams</div>
+        <div class="plan-price"><span class="currency">₹</span><span class="amount" data-monthly="999" data-annual="599">999</span><span class="period">/mo</span></div>
+        <div class="plan-desc">For HR teams &amp; career coaches</div>
+        <ul class="plan-features">
+          <li>✓ Everything in Pro</li>
+          <li>✓ Team dashboard</li>
+          <li>✓ Candidate tracking</li>
+          <li>✓ Analytics &amp; reports</li>
+          <li>✓ LinkedIn Optimizer</li>
+          <li>✓ Priority support</li>
+        </ul>
+        <button class="btn-outline full">Contact Sales</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <span class="brand-icon">⬡</span>
+      <span class="brand-text">ResumeForge</span>
+    </div>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+      <a href="#">Blog</a>
+    </div>
+    <p class="footer-copy">© 2025 ResumeForge. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
